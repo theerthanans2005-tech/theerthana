@@ -1,0 +1,34 @@
+body{
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1{
+    color: darkgreen;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:green;
+    padding:15px;
+}
+
+nav h2{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
